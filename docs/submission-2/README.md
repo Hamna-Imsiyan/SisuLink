@@ -22,4 +22,4 @@ https://github.com/Hamna-Imsiyan/SisuLink
 ## Project Files
 - `prototype-export/` — Final HTML prototype.
 - `walkthrough/` — Walkthrough evidence.
-- `SparkX26_S2_.pdf` — Submission report.
+- `SparkX26_S2_SparkVibes.pdf` — Submission report.
